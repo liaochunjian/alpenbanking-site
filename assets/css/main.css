@@ -363,7 +363,7 @@ p:last-child { margin-bottom: 0; }
 
 .brand:hover { text-decoration: none; }
 
-/* Brand mark (SVG badge + wordmark) */
+/* Brand mark (transparent arch emblem + wordmark) */
 
 .brand__logo {
   display: inline-flex;
@@ -374,9 +374,10 @@ p:last-child { margin-bottom: 0; }
 
 .brand__logo img {
   width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  box-shadow: var(--shadow-red);
+  height: auto;
+  aspect-ratio: 450 / 455;
+  object-fit: contain;
+  display: block;
 }
 
 .brand__sub {
@@ -515,8 +516,10 @@ p:last-child { margin-bottom: 0; }
 
 .footer-brand__logo img {
   width: 46px;
-  height: 46px;
-  border-radius: 13px;
+  height: auto;
+  aspect-ratio: 450 / 455;
+  object-fit: contain;
+  display: block;
 }
 
 .footer-address {
@@ -1391,6 +1394,9 @@ p:last-child { margin-bottom: 0; }
   .header__cta { display: none; }
   .site-header__inner { gap: var(--sp-2); }
   .brand { font-size: 1.18rem; }
+  /* Scale the arch emblem with the smaller wordmark on narrow screens */
+  .brand__logo img { width: 34px; }
+  .footer-brand__logo img { width: 42px; }
   .article-grid { grid-template-columns: 1fr; }
   .hero__stats { grid-template-columns: 1fr; }
   .logo-wall { grid-template-columns: repeat(2, 1fr); }

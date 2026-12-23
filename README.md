@@ -43,7 +43,8 @@ sgb-website/                     ← nginx root 指向这一层
 ├── robots.txt
 ├── assets/
 │   ├── css/main.css             全站样式（设计变量、组件、响应式、RTL、无障碍）
-│   ├── img/logo.svg             品牌标识
+│   ├── img/logo.png             品牌标识（透明底绿金拱门，450×455，页头/页脚/favicon 共用）
+│   ├── img/logo-preview.png     新标识在浅色与深色底上的效果预览
 │   └── js/
 │       ├── main.js              全站交互（导航 / 手风琴 / 标签页 / 文章 / FAQ / 表单）
 │       ├── i18n.js              语言切换引擎（EN / AR + RTL）

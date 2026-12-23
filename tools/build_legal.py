@@ -127,7 +127,7 @@ HEADER = """<!DOCTYPE html>
 <title>Compliance Centre | Terms, Privacy, Complaints and Documents | SGB</title>
 <meta name="description" content="SGB terms and conditions, privacy notice, complaints and feedback process, plus forms and documents such as financial reports and corporate governance.">
 <meta name="theme-color" content="#c8102e">
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
 <link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
@@ -136,7 +136,7 @@ HEADER = """<!DOCTYPE html>
 <header class="site-header">
   <div class="container site-header__inner">
     <a class="brand" href="index.html">
-      <span class="brand__logo" aria-hidden="true"><img src="assets/img/logo.svg" alt="" width="40" height="40" decoding="async"></span>
+      <span class="brand__logo" aria-hidden="true"><img src="assets/img/logo.png" alt="" width="40" height="40" decoding="async"></span>
       <span>Aplen Baruch bank
         <span class="brand__sub">Digital &amp; Traditional Finance</span>
       </span>
@@ -195,7 +195,7 @@ FOOTER = """
     <div class="site-footer__top">
       <div>
         <div class="brand" style="color:#fff;margin-bottom:1rem">
-          <span class="footer-brand__logo" aria-hidden="true"><img src="assets/img/logo.svg" alt="" width="46" height="46" loading="lazy" decoding="async"></span>
+          <span class="footer-brand__logo" aria-hidden="true"><img src="assets/img/logo.png" alt="" width="46" height="46" loading="lazy" decoding="async"></span>
           <span>Aplen Baruch bank<span class="brand__sub" style="color:#8d93a1">Digital &amp; Traditional Finance</span></span>
         </div>
         <p class="footer-address">Bahrain World Trade Center, West Tower,<br>Isa Al-Kabeer Avenue, Manama, Bahrain</p>
